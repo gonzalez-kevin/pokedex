@@ -10,10 +10,8 @@ describe.each([
         input: "testing",
         expected: ["testing"],
     }
-  // TODO: more test cases here
 ])("cleanInput($input)", ({ input, expected }) => {
   test(`Expected: ${expected}`, () => {
-    // TODO: call cleanInput with the input here
     const actual: string[] = cleanInput(input);
     // The `expect` and `toHaveLength` functions are from vitest
     // they will fail the test if the condition is not met
